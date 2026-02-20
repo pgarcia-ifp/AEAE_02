@@ -1,0 +1,75 @@
+@charset "UTF-8";
+/* CSS Document */
+
+body {
+    background-image: linear-gradient(50deg, beige 40%, pink 10%, pink 40%);
+}
+
+.cap {
+    height: 589px;
+    padding: 2rem;
+    width: auto;
+}
+
+h1 {
+    color: black;
+    font-family: Helvetica, Arial, sans-serif;
+    text-align: center;
+    font-size: 4rem;
+}
+
+.coche {
+    width: 60rem;
+    height: 38rem;
+    position: relative;
+    top: -10rem;
+    margin: auto;
+    background-image: url(../img/ani/back.png);
+    background-repeat: no-repeat;
+}
+
+.cos {
+    height: 960px;
+}
+
+ul {
+    height: 760px;
+    width: 70rem;
+    top: 1rem;
+    position: relative;
+    margin: auto;
+}
+
+li {
+    height: 12.5rem;
+    width: 21rem;
+    background: black;
+    margin: 1rem;
+    float: left;
+    color: white;
+    list-style-type: none;
+    font-size: 1rem;
+    line-height: 22rem;
+    background-size: cover;
+}
+
+.peu {
+    height: 13rem;
+    width: 13rem;
+    background-image: url(../img/logo_carsandfilms.png);
+    background-repeat: no-repeat;
+    margin: auto;
+    position: relative;
+    top: -8rem;
+}
+
+
+.pulp { background-image: url(../img/small/small_pulp.jpg);}
+.taxi { background-image: url(../img/small/small_taxi.jpg);}
+.gold { background-image: url(../img/small/small_bond.jpg);}
+.ghost { background-image: url(../img/small/small_ghost.jpg);}
+.mr { background-image: url(../img/small/small_bean.jpg);}
+.back { background-image: url(../img/small/small_back.jpg);}
+.rider { background-image: url(../img/small/small_rider.jpg);}
+.team { background-image: url(../img/small/small_team.jpg);}
+.bad { background-image: url(../img/small/small_break.jpg);}
